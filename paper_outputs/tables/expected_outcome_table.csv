@@ -1,0 +1,6 @@
+expected_outcome,status,evidence_in_notebook
+Bias Profiling,Achieved,bias_variance_table gives bias_proxy and variance_proxy for each attack family and model
+Generalization Bounds,Achieved,"generalization_bounds_table gives empirical_error, bound_margin, and error_upper_bound per attack family"
+Variance Reduction,Partially achieved,Lasso and Elastic Net variance_proxy can be compared with Random Forest; actual reduction depends on results
+Model Stability,Achieved,stability = 1 - variance_proxy is reported for every attack family and model
+Sample Complexity,Partially achieved,Class support and bound margins show how fewer samples increase uncertainty; formal sample-complexity proof is not implemented

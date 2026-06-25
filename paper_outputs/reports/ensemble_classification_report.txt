@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+         DoS       0.96      0.83      0.89      7460
+      Normal       0.66      0.97      0.79      9711
+       Probe       0.88      0.62      0.73      2421
+         R2L       0.97      0.06      0.11      2885
+         U2R       0.50      0.07      0.13        67
+
+    accuracy                           0.77     22544
+   macro avg       0.80      0.51      0.53     22544
+weighted avg       0.83      0.77      0.73     22544

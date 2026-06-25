@@ -1,0 +1,6 @@
+expected_outcome,status,evidence
+Bias Profiling,Achieved,bias_variance_by_attack_family.csv
+Generalization Bounds,Achieved,class_specific_generalization_bounds.csv
+Variance Reduction,Evaluated,variance_reduction_full_proof.csv shows variance comparison across model complexity and regularization settings.
+Model Stability,Achieved,stability values are calculated as 1 - variance_proxy for every attack family and model.
+Sample Complexity,Achieved,sample_complexity_summary_full_proof.csv shows decreasing sample-complexity bound as training size increases.

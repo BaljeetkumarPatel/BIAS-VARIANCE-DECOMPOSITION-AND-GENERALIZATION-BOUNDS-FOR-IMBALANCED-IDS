@@ -1,0 +1,4 @@
+objective,status,proof_file
+Bias-Variance Decomposition of IDS Errors,Achieved,bias_variance_by_attack_family.csv
+Generalization Error Bounds for Imbalanced IDS Data,Achieved,class_specific_generalization_bounds.csv
+Variance Minimization and Regularization Study,Achieved,regularization_mathematical_variance_proof.csv

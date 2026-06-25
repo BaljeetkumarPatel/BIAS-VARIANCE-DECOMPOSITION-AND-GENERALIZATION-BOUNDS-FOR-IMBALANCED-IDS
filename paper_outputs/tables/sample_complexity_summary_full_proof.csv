@@ -1,0 +1,6 @@
+class,actual_test_support,required_n_hoeffding,epsilon,delta,sufficient
+DoS,7460,185,0.1,0.05,Yes
+Normal,9711,185,0.1,0.05,Yes
+Probe,2421,185,0.1,0.05,Yes
+R2L,2885,185,0.1,0.05,Yes
+U2R,67,185,0.1,0.05,NO — under-sampled

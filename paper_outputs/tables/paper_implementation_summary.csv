@@ -1,0 +1,7 @@
+component,implemented_as
+Preprocessing,OneHotEncoder for categorical features and MinMaxScaler for numerical features
+Imbalance handling,Class-weighted models and class/family-wise metrics
+Regularization study,Lasso/L1 Logistic Regression and Elastic Net Logistic Regression
+Variance-weighted model integration,Random Forest + Lasso + Elastic Net with inverse-variance weighting
+Bias-variance decomposition,Bootstrap prediction disagreement by attack family
+Generalization bounds,Class-specific empirical error bounds with Hoeffding margin

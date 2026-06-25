@@ -1,0 +1,4 @@
+objective,status,evidence
+Bias-Variance Decomposition of IDS Errors,Achieved,"Class-wise bias_proxy, variance_proxy, and stability are calculated for Random Forest, Lasso, and Elastic Net."
+Generalization Error Bounds for Imbalanced IDS Data,Achieved,"Class-specific empirical error, bound margin, and error upper bound are calculated for each attack family."
+Variance Minimization and Regularization Study,Achieved,Lasso and Elastic Net regularization settings are evaluated and compared against model variance and stability.
